@@ -8,7 +8,16 @@ chat-app/
 ├── frontend/    React (Vite) client
 └── README.md    This file
 ```
+---
+## Live Demo
 
+| Item | URL |
+|---|---|
+| GitHub repo | https://github.com/vim12345/realtime-chat-app |
+| Live frontend | https://realtime-chat-app-pi-orcin.vercel.app |
+| Live backend (API) | https://realtime-chat-app-pwu8.onrender.com |
+
+> Note: the backend is on Render's free tier, which spins down after inactivity. The first request after idle time may take 30–50 seconds to respond while it wakes up — this is expected, not a bug.
 ---
 
 ## Features
